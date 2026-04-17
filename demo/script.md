@@ -28,7 +28,7 @@ your Postgres password.`
 ## Beat 2 — Install (t=18 to t=28)
 
 ```bash
-hermes skills install github:belmiroha/hermes-veil
+hermes skills install github:Zhekinmaksim/hermes-veil
 hermes /veil init
 # prompt appears, type a passphrase — show the passphrase being
 # obscured, don't show the keystrokes
@@ -124,7 +124,7 @@ Static card. Same cream background. Three lines only:
 ```
   VEIL
   privacy layer for Hermes Agent
-  github.com/belmiroha/hermes-veil
+  github.com/Zhekinmaksim/hermes-veil
 ```
 
 Fade to cream. End.

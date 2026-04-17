@@ -85,7 +85,7 @@ for the Docker image and `trigger_test.md` checklist.
 
 
 ```bash
-hermes skills install github:belmiroha/hermes-veil
+hermes skills install github:Zhekinmaksim/hermes-veil
 # or clone and point Hermes at the directory
 ```
 

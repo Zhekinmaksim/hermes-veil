@@ -101,7 +101,7 @@ OpenAI. And everyone who reads their logs."*
 **Шот 2.** Терминал, быстрая последовательность команд.
 
 ```bash
-$ hermes skills install github:belmiroha/hermes-veil
+$ hermes skills install github:Zhekinmaksim/hermes-veil
 ✓ scanning skill for security issues... ok
 ✓ installed veil v0.1.0
 
@@ -245,7 +245,7 @@ your vault file, you'll see it."*
 
      privacy layer for hermes agent
 
-       github.com/belmiroha/hermes-veil
+       github.com/Zhekinmaksim/hermes-veil
 ```
 
 Задержка 5 секунд, fade to cream.

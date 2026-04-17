@@ -34,11 +34,11 @@ tamper-evidence. ~$0.001 per publish.
 
 **Install:**
 ```
-hermes skills install github:belmiroha/hermes-veil
+hermes skills install github:Zhekinmaksim/hermes-veil
 hermes /veil init
 ```
 
-Repo, threat model, demo script: https://github.com/belmiroha/hermes-veil
+Repo, threat model, demo script: https://github.com/Zhekinmaksim/hermes-veil
 
 MIT. Feedback welcome — especially on patterns missing from the
 detector.
@@ -119,7 +119,7 @@ Memo program for tamper-evidence. ~$0.001 per publish.
 Tested against claude-sonnet-4.6 on a clean Ubuntu VPS. 34 unit tests
 + 18 smoke + 4 real-LLM trigger tests, all green.
 
-MIT. https://github.com/belmiroha/hermes-veil
+MIT. https://github.com/Zhekinmaksim/hermes-veil
 
 [screenshot 4]
 
