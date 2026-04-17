@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Skill runtime data — NEVER commit these
+# These contain real secrets if a developer tests locally
+*.age
+vault.age.tmp
+audit.log
+.hermes/.veil/
+secrets/
+
+# Backups from refactoring
+*.bak
+*.orig
