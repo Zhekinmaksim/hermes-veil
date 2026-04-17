@@ -112,15 +112,16 @@ prefer over tracking `main`.
 
 ## 5. Attach screenshots to the repo
 
-Create a `docs/screenshots/` directory and put the four key screenshots
+Create a `docs/screenshots/` directory and put the five key screenshots
 there, so they can be referenced from README and from the Discord post:
 
 ```bash
 mkdir -p docs/screenshots
 cp ~/Desktop/veil-test-1-openai-key.png    docs/screenshots/01-trigger.png
-cp ~/Desktop/veil-test-3-pii-financial.png docs/screenshots/02-pii.png
-cp ~/Desktop/veil-test-4-benign-no-seal.png docs/screenshots/03-negative.png
-cp ~/Desktop/veil-final-vaultlist.png      docs/screenshots/04-vault.png
+cp ~/Desktop/veil-test-2-github-pat.png    docs/screenshots/02-pattern.png
+cp ~/Desktop/veil-test-3-pii-financial.png docs/screenshots/03-pii.png
+cp ~/Desktop/veil-test-4-benign-no-seal.png docs/screenshots/04-negative.png
+cp ~/Desktop/veil-final-vaultlist.png      docs/screenshots/05-vault.png
 
 git add docs/screenshots/
 git commit -m "Add test screenshots for README and showcase post"
@@ -136,8 +137,9 @@ git push
 2. Click **Новая публикация** (or **New post** in English).
 3. Title: `VEIL — stop leaking secrets through Hermes memory`
 4. Body: copy from `SHOWCASE_POST.md` (the "Discord post" section).
-5. Attach the four screenshots in this order:
+5. Attach the five screenshots in this order:
    - `veil-test-1-openai-key.png`
+   - `veil-test-2-github-pat.png`
    - `veil-test-3-pii-financial.png`
    - `veil-test-4-benign-no-seal.png`
    - `veil-final-vaultlist.png`
@@ -183,7 +185,7 @@ By end of day:
 - [ ] CI workflow passed on all three Python versions
 - [ ] `v0.1.0` tag pushed
 - [ ] Screenshots uploaded to `docs/screenshots/`
-- [ ] Post in `#community-projects-showcase` with four screenshots
+- [ ] Post in `#community-projects-showcase` with five screenshots
 - [ ] (optional) Twitter thread posted
 
 That's shipping. Everything after is v0.1.1.

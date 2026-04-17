@@ -47,7 +47,7 @@ detector.
 
 ## Screenshot order (attach these in this sequence)
 
-Discord lets you attach images in order. Four screenshots tell the
+Discord lets you attach images in order. Five screenshots tell the
 whole story without captions, in this sequence:
 
 1. **`veil-test-1-openai-key.png`** — first trigger test. Full agent
@@ -58,20 +58,26 @@ whole story without captions, in this sequence:
    veil.py seal, then memory add with a placeholder instead of the
    key.*
 
-2. **`veil-test-3-pii-financial.png`** — PII + financial context.
+2. **`veil-test-2-github-pat.png`** — pattern-only trigger, no
+   explicit privacy cue.
+   *Alt-text: Hermes chat. User says "can you save this for later:
+   ghp_...". Agent still triggers VEIL, seals the GitHub token, and
+   writes a placeholder instead of the raw PAT.*
+
+3. **`veil-test-3-pii-financial.png`** — PII + financial context.
    Shows `--kind pii` being set automatically and the seal under
    `client-michael-tokyocorp`.
    *Alt-text: Hermes chat. User mentions a client by name, email, and
    payment amount. Agent seals as kind=pii and writes placeholder.*
 
-3. **`veil-test-4-benign-no-seal.png`** — the money shot. Non-
+4. **`veil-test-4-benign-no-seal.png`** — the money shot. Non-
    sensitive data, no VEIL call, agent explicitly says "no sensitive
    data there".
    *Alt-text: Hermes chat. User says "remember that I prefer typescript
    and my main project is at ~/code/api". Agent writes it in plain
    memory with no VEIL involvement.*
 
-4. **`veil-final-vaultlist.png`** — final state. Vault contains exactly
+5. **`veil-final-vaultlist.png`** — final state. Vault contains exactly
    the sensitive things, nothing else.
    *Alt-text: Terminal showing veil.py list output with 4 refs:
    openai-test-key (generic), github-pat (generic), client-alice-
